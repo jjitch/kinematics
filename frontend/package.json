@@ -14,14 +14,14 @@
     "three": "^0.184.0"
   },
   "devDependencies": {
-    "@types/three": "^0.184.0",
-    "@typescript-eslint/eslint-plugin": "^8.0.0",
+    "@types/three": "^0.184.1",
+    "@typescript-eslint/eslint-plugin": "^8.59.3",
     "@typescript-eslint/parser": "^8.0.0",
-    "eslint": "^10.3.0",
+    "eslint": "^10.4.0",
     "jsdom": "^29.0.0",
     "typescript": "^6.0.3",
-    "vite": "^8.0.10",
+    "vite": "^8.0.13",
     "vite-plugin-wasm": "^3.3.0",
-    "vitest": "^4.1.0"
+    "vitest": "^4.1.6"
   }
 }
